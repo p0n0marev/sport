@@ -1,0 +1,108 @@
+{
+    "registered_discount_percent": 5,
+    "free_delivery_from": 3000,
+    "legal_entities": [
+        {"id": "nutrition", "name": "ООО «Нутришн»"},
+        {"id": "merch", "name": "ООО «Мерч»"}
+    ],
+    "delivery_methods": [
+        {"id": "standard", "price": 350, "can_be_free": true},
+        {"id": "express", "price": 790, "can_be_free": false}
+    ],
+    "gift": {"from": 4000, "product_id": "protein-sample"},
+    "categories": [
+        {
+            "id": "sport-nutrition",
+            "name": "Спортивное питание",
+            "parent_id": null,
+            "hidden": false,
+            "promotion": {"percent": 5, "from": "2026-12-01", "to": "2026-12-31"}
+        },
+        {
+            "id": "protein",
+            "name": "Протеин",
+            "parent_id": "sport-nutrition",
+            "hidden": false,
+            "promotion": {"percent": 10, "from": "2026-12-01", "to": "2026-12-31"}
+        },
+        {
+            "id": "vitamins",
+            "name": "Витамины",
+            "parent_id": "sport-nutrition",
+            "hidden": true,
+            "promotion": {"percent": 20, "from": "2026-12-01", "to": "2026-12-31"}
+        },
+        {
+            "id": "merch",
+            "name": "Мерч",
+            "parent_id": null,
+            "hidden": false,
+            "promotion": null
+        },
+        {
+            "id": "clothing",
+            "name": "Одежда",
+            "parent_id": "merch",
+            "hidden": false,
+            "promotion": {"percent": 15, "from": "2026-11-01", "to": "2026-12-15"}
+        }
+    ],
+    "products": [
+        {
+            "id": "whey",
+            "name": "Сывороточный протеин 900 г",
+            "price": 2490,
+            "category_ids": ["protein"],
+            "legal_entity": "nutrition"
+        },
+        {
+            "id": "casein",
+            "name": "Казеин 900 г",
+            "price": 2190,
+            "category_ids": ["protein"],
+            "legal_entity": "nutrition"
+        },
+        {
+            "id": "bcaa",
+            "name": "BCAA 300 г",
+            "price": 1290,
+            "category_ids": ["sport-nutrition"],
+            "legal_entity": "nutrition"
+        },
+        {
+            "id": "multi",
+            "name": "Мультивитамины",
+            "price": 890,
+            "category_ids": ["vitamins"],
+            "legal_entity": "nutrition"
+        },
+        {
+            "id": "tshirt",
+            "name": "Футболка Dancecolor",
+            "price": 1990,
+            "category_ids": ["clothing"],
+            "legal_entity": "merch"
+        },
+        {
+            "id": "shaker",
+            "name": "Шейкер 600 мл",
+            "price": 690,
+            "category_ids": ["protein", "merch"],
+            "legal_entity": "merch"
+        },
+        {
+            "id": "protein-sample",
+            "name": "Пробник протеина",
+            "price": 0,
+            "category_ids": ["protein"],
+            "legal_entity": "nutrition",
+            "purchasable": false
+        }
+    ],
+    "promo_codes": [
+        {"code": "SALE10", "percent": 10, "from": "2026-01-01", "to": "2026-12-31"},
+        {"code": "BIG7", "percent": 7, "from": "2026-01-01", "to": "2026-12-31", "min_order": 5000},
+        {"code": "OLD20", "percent": 20, "from": "2025-01-01", "to": "2025-12-31"},
+        {"code": "NEXT15", "percent": 15, "from": "2027-01-01", "to": "2027-01-31"}
+    ]
+}
